@@ -200,137 +200,137 @@ No, actualmente las mascotas no pueden subir de nivel ni mejorar sus habilidades
 
 Sí, la energía se consume al realizar actividades como minar y combatir zombis.
 
-#### 31. ¿La energía se recupera automáticamente con el tiempo?
+31. ¿La energía se recupera automáticamente con el tiempo?
 
 No, la energía no se recupera automáticamente. Para recuperarla necesitas consumir bebidas 🧃.
 
-#### 32. ¿Qué sucede cuando te quedas sin energía?
+32. ¿Qué sucede cuando te quedas sin energía?
 
 No podrás realizar actividades que consuman energía, como minar o combatir. Deberás consumir una bebida para recuperarla.
 
 🗺️ Mapas y ubicaciones
 
-#### 33. ¿Qué diferencias existen entre los mapas?
+33. ¿Qué diferencias existen entre los mapas?
 
 Por el momento, la principal diferencia entre los mapas son los recursos disponibles en cada uno.
 
-#### 34. ¿Los mapas tienen diferentes costos para acceder a ellos?
+34. ¿Los mapas tienen diferentes costos para acceder a ellos?
 
 Sí, los mapas pueden tener diferentes costos de acceso.
 
-#### 35. ¿Qué requisitos necesito para desbloquear otros mapas?
+35. ¿Qué requisitos necesito para desbloquear otros mapas?
 
 Necesitas contar con la cantidad de experiencia (XP) y dinero que se solicite para desbloquear cada mapa.
 
 🎒 Inventario
 
-#### 36. ¿El inventario tiene un límite de capacidad?
+36. ¿El inventario tiene un límite de capacidad?
 
 No, puedes almacenar tantos objetos como quieras.
 
-#### 37. ¿Los objetos del inventario se pueden vender?
+37. ¿Los objetos del inventario se pueden vender?
 
 Sí, puedes vender los objetos de tu inventario para conseguir dinero.
 
 🏆 Misiones
 
-#### 38. ¿Las misiones se pueden repetir?
+38. ¿Las misiones se pueden repetir?
 
 No, cada misión solamente puede completarse una vez.
 
-#### 39. ¿Cómo funcionan los objetivos de las misiones?
+39. ¿Cómo funcionan los objetivos de las misiones?
 
 Cada misión cuenta con objetivos específicos que debes cumplir para completarla.
 
-#### 40. ¿Las misiones tienen algún límite de tiempo?
+40. ¿Las misiones tienen algún límite de tiempo?
 
 Las misiones normales están disponibles permanentemente. Únicamente las misiones de eventos especiales tienen un límite de tiempo y dejan de estar disponibles cuando termina el evento.
 
 🎉 Eventos especiales
 
-#### 41. ¿Qué recompensas ofrecen los eventos especiales?
+41. ¿Qué recompensas ofrecen los eventos especiales?
 
 Los eventos especiales ofrecen recompensas exclusivas, principalmente insignias para tu perfil.
 
-#### 42. ¿Las insignias de los eventos se pueden conseguir después de que termina el evento?
+42. ¿Las insignias de los eventos se pueden conseguir después de que termina el evento?
 
 Las insignias son exclusivas de cada evento. Cuando termina, dejan de estar disponibles hasta que el evento vuelva a realizarse, momento en el que tendrás otra oportunidad de conseguirlas.
 
 🛒 Tienda
 
-#### 43. ¿La tienda tiene artículos permanentes o cambia su catálogo?
+43. ¿La tienda tiene artículos permanentes o cambia su catálogo?
 
 La tienda cuenta con un catálogo permanente. Sus artículos no cambian por el momento.
 
-#### 44. ¿Todos los artículos de la tienda se pueden comprar en cualquier momento?
+44. ¿Todos los artículos de la tienda se pueden comprar en cualquier momento?
 
 Sí, todos los artículos están disponibles en cualquier momento, siempre que tengas suficiente dinero para comprarlos.
 
-#### 45. ¿Cuántas veces puedo comprar un mismo artículo?
+45. ¿Cuántas veces puedo comprar un mismo artículo?
 
 Puedes comprar un mismo artículo tantas veces como quieras, siempre que no hayas alcanzado el límite máximo de las estadísticas correspondientes.
 
-#### 46. ¿Qué estadísticas tienen un límite máximo?
+46. ¿Qué estadísticas tienen un límite máximo?
 
 Actualmente, las estadísticas que tienen un límite máximo son la vida y la energía.
 
-#### 47. ¿Puedo aumentar permanentemente mi vida y energía máximas?
+47. ¿Puedo aumentar permanentemente mi vida y energía máximas?
 
 No, actualmente no existe un sistema para aumentar permanentemente los límites máximos de vida y energía.
 
 📊 Clasificación e interacción
 
-#### 48. ¿Zombo tiene un sistema de clasificación o ranking?
+48. ¿Zombo tiene un sistema de clasificación o ranking?
 
 No, por el momento Zombo no cuenta con un sistema de clasificación o ranking.
 
-#### 49. ¿Puedo intercambiar objetos con otros jugadores?
+49. ¿Puedo intercambiar objetos con otros jugadores?
 
 No, actualmente no existe un sistema de intercambio de objetos o recursos entre jugadores.
 
 🏅 Logros
 
-#### 50. ¿Zombo cuenta con un sistema de logros?
+50. ¿Zombo cuenta con un sistema de logros?
 
 Sí, Zombo cuenta con un sistema de logros que permite conseguir reconocimientos por las actividades y avances que realices dentro del juego.
 
-#### 51. ¿Los logros otorgan recompensas?
+51. ¿Los logros otorgan recompensas?
 
 Sí, al completar logros recibirás recompensas.
 
-#### 52. ¿Qué tipo de recompensas otorgan los logros?
+52. ¿Qué tipo de recompensas otorgan los logros?
 
 Los logros pueden otorgar dinero, experiencia (XP) e insignias para tu perfil.
 
-#### 53. ¿Los logros se pueden completar varias veces?
+53. ¿Los logros se pueden completar varias veces?
 
 No, cada logro solamente puede completarse una vez por usuario. Sus recompensas tampoco pueden reclamarse nuevamente.
 
-#### 54. ¿Los logros se conservan después de morir?
+54. ¿Los logros se conservan después de morir?
 
 Sí, los logros permanecen guardados en tu perfil incluso si mueres y comienzas una nueva partida.
 
-#### 55. ¿Los logros tienen diferentes categorías o tipos?
+55. ¿Los logros tienen diferentes categorías o tipos?
 
 Sí, los logros están organizados en diferentes categorías relacionadas con las actividades y el progreso que puedes realizar dentro de Zombo.
 
-#### 56. ¿Puedo consultar mi progreso en los logros antes de completarlos?
+56. ¿Puedo consultar mi progreso en los logros antes de completarlos?
 
 Sí, puedes consultar el progreso de cada logro para saber cuánto te falta para completarlo.
 
-#### 57. ¿Los logros tienen requisitos especiales para completarlos?
+57. ¿Los logros tienen requisitos especiales para completarlos?
 
 No, los logros no tienen requisitos especiales. Sin embargo, algunas funciones necesarias para completar ciertos logros sí pueden requerir cumplir determinados requisitos.
 
-#### 58. ¿Los logros se pueden completar en cualquier mapa?
+58. ¿Los logros se pueden completar en cualquier mapa?
 
 Sí, los logros se pueden completar en cualquier mapa, siempre que realices las actividades necesarias.
 
-#### 59. ¿Los logros tienen alguna fecha límite para completarse?
+59. ¿Los logros tienen alguna fecha límite para completarse?
 
 No, los logros están disponibles permanentemente. Puedes completarlos en cualquier momento.
 
-#### 60. ¿Hay algo más que deba saber sobre los logros?
+60. ¿Hay algo más que deba saber sobre los logros?
 
 No, por el momento no hay ninguna otra característica o regla adicional que debas conocer sobre los logros.
 
@@ -339,5 +339,4 @@ No, por el momento no hay ninguna otra característica o regla adicional que deb
 - [@kiradareaper](https://www.github.com/kiradareaper)
 
 - Magical Studio 2017 - 2026
-
 
